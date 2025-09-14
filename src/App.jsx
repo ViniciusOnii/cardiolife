@@ -9,6 +9,8 @@ import ContadorSeguro from "./components/ContadorSeguro";
 import CicloDeVida from "./components/CicloDeVida";
 import BotaoEvento from "./components/BotaoEvento";
 import TextoDinamico from "./components/TextoDinamico";
+import MensagemLogin from "./components/MensagemLogin";
+import MensagemUsuario from "./components/MensagemUsuario";
 
 export default function App() {
   return (
@@ -44,6 +46,12 @@ export default function App() {
       <hr style={{ margin: "20px 0" }} />
 
       <TextoDinamico />
+      <hr style={{ margin: "20px 0" }} />
+
+      <MensagemLogin />
+      <hr style={{ margin: "20px 0" }} />
+
+      <MensagemUsuario />
     </main>
   );
 }
