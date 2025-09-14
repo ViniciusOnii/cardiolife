@@ -6,6 +6,9 @@ import Contador from "./components/Contador";
 import UsuarioInfo from "./components/UsuarioInfo";
 import ListaNumeros from "./components/ListaNumeros";
 import ContadorSeguro from "./components/ContadorSeguro";
+import CicloDeVida from "./components/CicloDeVida";
+import BotaoEvento from "./components/BotaoEvento";
+import TextoDinamico from "./components/TextoDinamico";
 
 export default function App() {
   return (
@@ -32,6 +35,15 @@ export default function App() {
       <hr style={{ margin: "20px 0" }} />
 
       <ContadorSeguro />
+      <hr style={{ margin: "20px 0" }} />
+
+      <CicloDeVida />
+      <hr style={{ margin: "20px 0" }} />
+
+      <BotaoEvento />
+      <hr style={{ margin: "20px 0" }} />
+
+      <TextoDinamico />
     </main>
   );
 }
